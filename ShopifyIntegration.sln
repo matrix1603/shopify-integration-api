@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33205.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ShopifyIntegration.Api", "ShopifyIntegration.Api\ShopifyIntegration.Api.csproj", "{CD3651CA-1B99-4770-9788-93992BEB8AFB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ShopifyIntegration.Core", "ShopifyIntegration.Core\ShopifyIntegration.Core.csproj", "{778CB3E1-B2AC-4CAA-AF74-5281466C0DFF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD3651CA-1B99-4770-9788-93992BEB8AFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD3651CA-1B99-4770-9788-93992BEB8AFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD3651CA-1B99-4770-9788-93992BEB8AFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD3651CA-1B99-4770-9788-93992BEB8AFB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{778CB3E1-B2AC-4CAA-AF74-5281466C0DFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{778CB3E1-B2AC-4CAA-AF74-5281466C0DFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{778CB3E1-B2AC-4CAA-AF74-5281466C0DFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{778CB3E1-B2AC-4CAA-AF74-5281466C0DFF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ADCDC1AD-35C8-45AE-8D87-8B857E7CF966}
+	EndGlobalSection
+EndGlobal
